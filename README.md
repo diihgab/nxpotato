@@ -4,13 +4,18 @@
 
 Performance optimization toolkit for [NXNative](https://github.com/seedds/nxnative) on memory-constrained Apple Silicon devices.
 
+> [!WARNING]
+> **Experimental community alpha.** This release provides testing and collaboration infrastructure; it does not yet ship a proven Zelda performance patch. Expect incomplete features, game-specific compatibility issues, and breaking changes. Never use your only save copy.
+
+Community testing is welcome: share controlled results in [Performance reports](https://github.com/diihgab/nxpotato/issues/new?template=performance.yml), report reproducible problems in [Issues](https://github.com/diihgab/nxpotato/issues), and coordinate experiments in [Discussions](https://github.com/diihgab/nxpotato/discussions).
+
 NXPotato keeps game files outside its repository and layers portable launch profiles, isolated saves, reproducible benchmarks, conservative BYML tooling, and a minimal native macOS launcher over an existing NXNative installation. It is an independent community project and is not affiliated with or endorsed by Nintendo, Apple, Discord, NXNative, or any game publisher.
 
 > Users must supply their own legally obtained game data and comply with applicable laws and licenses. NXPotato does not distribute games, firmware, keys, shaders, or extracted assets.
 
 ## Project status
 
-NXPotato is currently **v0.1.0-alpha**. The foundation is implemented; optimization results are not yet claimed.
+NXPotato is currently **v0.1.0-alpha**. The foundation is implemented; optimization results are not yet claimed. Public testing is intended to produce the evidence and compatibility matrix required for future performance profiles.
 
 | Capability | Status |
 |---|---|
