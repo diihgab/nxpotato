@@ -1,0 +1,26 @@
+name: Performance result
+description: Submit a controlled benchmark result.
+title: "perf: "
+labels: [performance]
+body:
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware and software
+      description: Mac, RAM, macOS, NXNative commit, NXPotato commit.
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Benchmark protocol
+      description: Scene, route, duration, window, cache state, profile, and variable changed.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Results
+      description: Frame-time percentiles, memory peaks, stalls, and residency measurements.
+    validations:
+      required: true

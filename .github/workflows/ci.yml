@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Python syntax
+        run: python -m compileall -q tools tests
+      - name: Shell syntax
+        run: sh -n scripts/* launcher/*.sh
+      - name: Profile validation
+        run: python -c "import pathlib,sys; sys.path.insert(0,'tools'); from read_env import read; [read(p) for p in pathlib.Path('profiles').glob('*.env')]"
+      - name: Publication safety
+        run: python tools/check_forbidden.py
+
+  macos-launcher:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Type-check launcher
+        run: swiftc -typecheck -framework AppKit -framework Foundation launcher/Launcher.swift
+      - name: Build minimal bundle
+        run: NXPOTATO_APP_PATH="$RUNNER_TEMP/NXPotato.app" ./launcher/build-app.sh

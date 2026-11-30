@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">NXPotato</title><desc id="desc">Maximum performance. Minimum graphics.</desc>
+  <rect width="1280" height="360" rx="28" fill="#15191f"/>
+  <g transform="translate(70 34) scale(.56)"><path fill="#d97825" stroke="#f7b23b" stroke-width="18" d="M153 62c64-38 171-25 226 29 31 31 40 76 43 119 4 52 42 87 21 144-25 68-106 103-181 99-89-5-180-39-196-123-11-58 29-102 43-153 12-44 7-88 44-115z"/><path fill="none" stroke="#12dfc5" stroke-width="16" d="M80 245h105l31-31h80M70 292h129l28 28h75"/><path fill="#20242b" d="M210 367a114 114 0 0 1 215 20l-35 4a79 79 0 0 0-147-13z"/><path fill="#12dfc5" d="M317 367l91-49-67 79z"/></g>
+  <text x="410" y="170" fill="#f7b23b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="104" font-weight="800">NXPotato</text>
+  <text x="416" y="235" fill="#e8edf2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="34">Maximum performance. Minimum graphics.</text>
+  <path d="M416 267h660" stroke="#12dfc5" stroke-width="7" stroke-linecap="round"/>
+</svg>

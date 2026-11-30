@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+PYTHON=$($ROOT/tools/read_env.py "$ROOT/config/paths.env" PYTHON)
+exec "$PYTHON" "$ROOT/tools/refresh_test_save.py" "$@"

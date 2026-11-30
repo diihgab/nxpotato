@@ -1,0 +1,20 @@
+NXPotato
+Copyright (c) 2026 Diego Gabriel and contributors
+
+NXPotato is an independent project. It is not affiliated with or endorsed by
+Nintendo, Apple, Discord, NXNative, or any game publisher.
+
+References:
+
+- NXNative, Copyright (c) 2026 seedds, MIT License.
+  https://github.com/seedds/nxnative
+- Kid with Sword Remake, MIT License.
+  https://github.com/cheemu21/kid-with-sword-remake
+
+NXPotato does not redistribute either project, the Discord Social SDK, game
+files, game artwork, firmware, cryptographic keys, compiled commercial shaders,
+or extracted configuration data. Product and company names belong to their
+respective owners.
+
+The NXPotato logo, icon, and banner in assets/ are original project artwork
+released under the repository's MIT License.

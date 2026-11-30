@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+TARGET="$ROOT/config/paths.env"
+if test -e "$TARGET"; then
+    echo "refusing to overwrite $TARGET" >&2
+    exit 2
+fi
+/bin/cp "$ROOT/config/paths.env.example" "$TARGET"
+echo "created $TARGET; edit its paths before running NXPotato"

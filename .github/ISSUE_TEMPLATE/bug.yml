@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible NXPotato problem without proprietary data.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach game files, keys, saves, proprietary shaders, or personal logs without redaction.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Mac model, memory, macOS, NXNative commit, NXPotato commit, and profile.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence
+      description: Metrics or log excerpts with personal paths and proprietary identifiers removed.
