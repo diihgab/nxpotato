@@ -1,0 +1,33 @@
+name: Relatar bug (PT-BR)
+description: Relate um problema reproduzível sem incluir dados proprietários.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Não anexe jogos, chaves, saves, shaders proprietários ou logs sem remover caminhos e dados pessoais.
+  - type: textarea
+    id: resumo
+    attributes:
+      label: Resumo
+      description: Explique o que aconteceu e o que deveria acontecer.
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Modelo do Mac, memória, macOS, commit do NXNative, commit do NXPotato e perfil utilizado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências anonimizadas
+      description: Métricas ou trechos de log sem caminhos pessoais ou identificadores proprietários.

@@ -1,0 +1,29 @@
+name: Resultado de desempenho (PT-BR)
+description: Envie um benchmark controlado para ajudar na matriz de compatibilidade.
+title: "perf: "
+labels: [performance]
+body:
+  - type: markdown
+    attributes:
+      value: Altere somente uma variável por comparação e nunca anexe arquivos do jogo, chaves ou saves.
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware e software
+      description: Mac, memória, macOS, commit do NXNative e commit do NXPotato.
+    validations:
+      required: true
+  - type: textarea
+    id: protocolo
+    attributes:
+      label: Protocolo do benchmark
+      description: Cena, rota, duração, janela, estado do cache, perfil e variável alterada.
+    validations:
+      required: true
+  - type: textarea
+    id: resultados
+    attributes:
+      label: Resultados
+      description: Percentis de frame time, picos de memória, travamentos e medições de residency.
+    validations:
+      required: true

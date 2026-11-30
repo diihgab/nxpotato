@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="NXPotato — Maximum performance. Minimum graphics." width="100%"></p>
 
+<p align="center"><strong>English</strong> · <a href="README.pt-BR.md">Português (Brasil)</a></p>
+
 # NXPotato
 
 Performance optimization toolkit for [NXNative](https://github.com/seedds/nxnative) on memory-constrained Apple Silicon devices.
